@@ -1,0 +1,11 @@
+Stock ID,Make,Model,Year,Color,Price,Mileage
+C001,Toyota,Camry,2024,White,28500,12000
+C002,Honda,Civic,2023,Black,24500,18000
+C003,Ford,Mustang,2022,Red,32000,22000
+C004,Chevrolet,Malibu,2024,Silver,27000,9000
+C005,Hyundai,Elantra,2023,Blue,21500,16000
+C006,Kia,Sportage,2024,Gray,29500,11000
+C007,Nissan,Altima,2022,White,23000,25000
+C008,Volkswagen,Jetta,2023,Black,25500,14000
+C009,BMW,3 Series,2022,Blue,41000,19000
+C010,Mercedes-Benz,C-Class,2023,Silver,48500,13000

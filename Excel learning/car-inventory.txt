@@ -1,0 +1,81 @@
+Car Inventory
+
+Stock ID: C001
+Make: Toyota
+Model: Camry
+Year: 2024
+Color: White
+Price: 28500
+Mileage: 12000
+
+Stock ID: C002
+Make: Honda
+Model: Civic
+Year: 2023
+Color: Black
+Price: 24500
+Mileage: 18000
+
+Stock ID: C003
+Make: Ford
+Model: Mustang
+Year: 2022
+Color: Red
+Price: 32000
+Mileage: 22000
+
+Stock ID: C004
+Make: Chevrolet
+Model: Malibu
+Year: 2024
+Color: Silver
+Price: 27000
+Mileage: 9000
+
+Stock ID: C005
+Make: Hyundai
+Model: Elantra
+Year: 2023
+Color: Blue
+Price: 21500
+Mileage: 16000
+
+Stock ID: C006
+Make: Kia
+Model: Sportage
+Year: 2024
+Color: Gray
+Price: 29500
+Mileage: 11000
+
+Stock ID: C007
+Make: Nissan
+Model: Altima
+Year: 2022
+Color: White
+Price: 23000
+Mileage: 25000
+
+Stock ID: C008
+Make: Volkswagen
+Model: Jetta
+Year: 2023
+Color: Black
+Price: 25500
+Mileage: 14000
+
+Stock ID: C009
+Make: BMW
+Model: 3 Series
+Year: 2022
+Color: Blue
+Price: 41000
+Mileage: 19000
+
+Stock ID: C010
+Make: Mercedes-Benz
+Model: C-Class
+Year: 2023
+Color: Silver
+Price: 48500
+Mileage: 13000
