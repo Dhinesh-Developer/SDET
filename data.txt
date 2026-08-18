@@ -1,0 +1,4 @@
+Hello python
+I am learning file handling
+New content
+This is new content
